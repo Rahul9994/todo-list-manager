@@ -1,7 +1,9 @@
 import sys
+from view_task import view_tasks
 
 # each feature adds its import above and its command below
 commands = {
+    "view": view_tasks,
 }
 
 if len(sys.argv) > 1 and sys.argv[1] in commands:
