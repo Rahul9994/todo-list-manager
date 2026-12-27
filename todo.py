@@ -1,10 +1,12 @@
 import sys
+from delete_task import delete_task
 from complete_task import complete_task
 from view_task import view_tasks
 from add_task import add_task
 
 # each feature adds its import above and its command below
 commands = {
+    "delete": delete_task,
     "complete": complete_task,
     "view": view_tasks,
     "add": add_task,
